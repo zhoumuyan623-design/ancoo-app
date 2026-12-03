@@ -1,0 +1,6 @@
+{
+  "name": "ANCOO — Mindful Craft Chocolate",
+  "description": "An artisanal single-origin craft chocolate experience pairing pure cacao with mindful emotional rituals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

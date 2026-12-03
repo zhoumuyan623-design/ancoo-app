@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_tab" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Epilogue:ital,wght@0,300;0,400;0,500;0,600;1,400&amp;family=Noto+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{width:100vw;margin:0;padding:0;}body{overscroll-behavior:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { colors: { "secondary-fixed": "#ffdcbc", "on-surface-variant": "#54433e", "on-tertiary-fixed": "#331202", "error": "#ba1a1a", "outline": "#87736d", "surface-container-high": "#ede7df", "on-error-container": "#93000a", "on-background": "#1d1b16", "inverse-primary": "#ffb59e", "on-primary-container": "#d87e61", "on-primary": "#ffffff", "error-container": "#ffdad6", "surface-container-highest": "#e7e2d9", "on-primary-fixed-variant": "#77321b", "surface-tint": "#944930", "primary-fixed": "#ffdbd0", "surface": "#fff9ef", "surface-variant": "#e7e2d9", "tertiary": "#301001", "inverse-on-surface": "#f6f0e7", "surface-bright": "#fff9ef", "on-secondary": "#ffffff", "on-secondary-container": "#795b3c", "on-secondary-fixed-variant": "#5c4124", "primary-container": "#561a05", "on-tertiary": "#ffffff", "surface-container": "#f3ede4", "on-primary-fixed": "#3a0b00", "tertiary-fixed-dim": "#f7b99b", "outline-variant": "#dac1ba", "surface-container-lowest": "#ffffff", "on-secondary-fixed": "#2b1701", "on-tertiary-fixed-variant": "#673c26", "primary": "#360a00", "surface-dim": "#dfd9d1", "secondary": "#76593a", "on-error": "#ffffff", "inverse-surface": "#32302a", "primary-fixed-dim": "#ffb59e", "on-surface": "#1d1b16", "tertiary-container": "#4a2410", "on-tertiary-container": "#c1896e", "surface-container-low": "#f9f3ea", "secondary-container": "#fed6af", "tertiary-fixed": "#ffdbcc", "secondary-fixed-dim": "#e6c09a", "background": "#fff9ef" }, borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, spacing: { "space-sm": "0.5rem", "margin": "1.5rem", "gutter-mobile": "0.75rem", "space-md": "1rem", "margin-mobile": "1.25rem", "space-xs": "0.25rem", "space-lg": "1.5rem", "gutter": "1rem", "space-xl": "2.5rem" }, fontFamily: { "headline-lg": ["Epilogue"], "label-sm": ["Epilogue"], "body-md": ["Noto Sans"], "display": ["Epilogue"], "headline-sm": ["Epilogue"], "headline-md": ["Epilogue"], "body-sm": ["Noto Sans"], "label-lg": ["Epilogue"], "label-md": ["Epilogue"], "body-lg": ["Noto Sans"] }, fontSize: { "headline-lg": ["30px", { "lineHeight": "38px", "letterSpacing": "-0.01em", "fontWeight": "400" }], "label-sm": ["10px", { "lineHeight": "14px", "letterSpacing": "0.1em", "fontWeight": "600" }], "body-md": ["14px", { "lineHeight": "22px", "letterSpacing": "0.01em", "fontWeight": "400" }], "display": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "300" }], "headline-sm": ["20px", { "lineHeight": "28px", "letterSpacing": "0.01em", "fontWeight": "500" }], "headline-md": ["24px", { "lineHeight": "32px", "letterSpacing": "0em", "fontWeight": "500" }], "body-sm": ["12px", { "lineHeight": "18px", "letterSpacing": "0.02em", "fontWeight": "400" }], "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.06em", "fontWeight": "600" }], "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.08em", "fontWeight": "500" }], "body-lg": ["16px", { "lineHeight": "26px", "letterSpacing": "0.01em", "fontWeight": "400" }] } } } };</script><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head><body class="bg-surface font-body-md text-on-surface antialiased flex flex-col min-h-screen"><header class="fixed top-0 w-full z-50 bg-surface/80 backdrop-blur-xl pt-safe shadow-[0_1px_8px_rgba(86,26,5,0.04)]"><div class="h-16 px-margin-mobile flex items-center justify-between"><div class="flex items-center gap-space-sm"><span class="font-headline-md text-headline-md tracking-wider text-primary font-bold">ANCOO</span></div><div class="flex items-center gap-space-sm"><div aria-label="Language Switcher" class="flex items-center bg-surface-container-high rounded-full p-0.5" role="group"><button class="min-h-[44px] px-3 py-1 rounded-full bg-primary-container text-on-primary font-label-sm text-label-sm shadow-[0_2px_8px_rgba(86,26,5,0.12)] transition-all" type="button">中文</button><button class="min-h-[44px] px-3 py-1 rounded-full text-on-surface-variant hover:text-on-surface font-label-sm text-label-sm transition-all" type="button">EN</button></div><button aria-label="Search" class="w-11 h-11 flex items-center justify-center rounded-full text-on-surface hover:text-primary transition-colors" type="button"><span class="material-symbols-outlined text-[22px]">search</span></button><button aria-label="Notifications" class="w-11 h-11 flex items-center justify-center rounded-full text-on-surface hover:text-primary transition-colors" type="button"><span class="material-symbols-outlined text-[22px]">notifications</span></button><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="flex flex-col relative w-full pt-16 pb-24 bg-surface min-h-screen"><div class="flex flex-col w-full text-on-surface">
+<!-- Editorial Page Header / Chapter Eyebrow -->
+<header class="px-margin-mobile pt-space-lg pb-space-md">
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-secondary-container/50 text-on-secondary-container mb-space-sm">
+<span class="w-1.5 h-1.5 rounded-full bg-primary-container"></span>
+<span class="font-label-sm text-label-sm tracking-wider uppercase">ORIGIN &amp; CRAFT · 溯源与慢工 · ISSUE NO. 06</span>
+</div>
+<h1 class="font-headline-lg text-headline-lg text-primary tracking-tight font-medium mt-1 mb-1">
+      每一块巧克力的慢工旅程
+    </h1>
+<p class="font-headline-sm text-headline-sm text-secondary italic font-light mb-space-md">
+      The Slow Journey from Forest Canopy to Cocoa Melt.
+    </p>
+<div class="p-space-md rounded-xl bg-surface-container-low text-on-surface-variant relative overflow-hidden shadow-sm">
+<div class="absolute -right-4 -bottom-4 w-24 h-24 rounded-full bg-secondary-container/20 pointer-events-none"></div>
+<p class="font-body-md text-body-md leading-relaxed">
+        从南美原始森林的遮阴种植园，到工坊内 72 小时的花岗岩慢磨。我们倾听土地与时间的节奏，让每一颗原生可可豆，保留最真挚的呼吸与风土。
+      </p>
+</div>
+</header>
+<!-- Interactive Origin Terroir Selector -->
+<section class="mt-space-md">
+<div class="px-margin-mobile flex items-center justify-between mb-space-sm">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[18px] text-primary">public</span>
+<span class="font-label-md text-label-md tracking-wider text-primary font-semibold">可可全球风土微产区 · TERROIR</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-widest">3 Origins</span>
+</div>
+<!-- Terroir Tab Pills -->
+<div class="px-margin-mobile flex gap-2 overflow-x-auto pb-2 scrollbar-none" id="originTabs">
+<button class="origin-btn shrink-0 px-4 py-2 rounded-full bg-primary-container text-on-primary font-label-md text-label-md shadow-sm transition-all" data-origin="ecuador">
+        Ecuador · 厄瓜多尔 · 纳波河谷
+      </button>
+<button class="origin-btn shrink-0 px-4 py-2 rounded-full bg-surface-container-high text-on-surface-variant font-label-md text-label-md transition-all hover:bg-surface-container-highest" data-origin="madagascar">
+        Madagascar · 马达加斯加 · 桑巴拉诺
+      </button>
+<button class="origin-btn shrink-0 px-4 py-2 rounded-full bg-surface-container-high text-on-surface-variant font-label-md text-label-md transition-all hover:bg-surface-container-highest" data-origin="peru">
+        Peru · 秘鲁 · 库斯科原生种
+      </button>
+</div>
+<!-- Featured Terroir Card -->
+<div class="px-margin-mobile mt-space-sm">
+<div class="rounded-xl overflow-hidden bg-surface-container-lowest shadow-md">
+<!-- Terroir Photo Banner -->
+<div class="relative w-full h-56 bg-surface-container">
+<img alt="Agroforestry cocoa farm in Ecuador with ripe cacao pods" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC18nhe3i73G0ZVAh1cvuBG-wXG_EyZ8dbUI1LY2KJHyCoAA2gIwpV3Kq11sGBf79bi8cHIoaE8y1l60NGO3jiJW1DZI9vpttOIl-vD7DwWJI7u-426Iy5Hw_dMVQmj6-UR9HrjEhyXaWxzpoS1JPPN-zIBWiey_vVeqD147xfuYPM2P0Vh3W1DhI7-1yGrfMt0e3uOwzvN_teD-7T72WLT5fSs6a-4Y1erulWI4-oE"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/80 via-primary/20 to-transparent"></div>
+<div class="absolute bottom-3 left-4 right-4 flex items-end justify-between">
+<span class="px-3 py-1 rounded-full bg-surface/90 backdrop-blur-md text-primary font-label-sm text-label-sm font-semibold tracking-wide shadow-sm">
+              Ecuador Single Estate · Hacienda Victoria 70%
+            </span>
+<span class="flex items-center gap-1 text-on-primary font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[16px] text-tertiary-fixed">eco</span> 原生遮阴林
+            </span>
+</div>
+</div>
+<!-- Terroir Specs 2x2 Grid -->
+<div class="p-space-md grid grid-cols-2 gap-space-sm bg-surface-container-low">
+<div class="p-3 rounded-lg bg-surface-container-lowest">
+<div class="flex items-center gap-1.5 text-secondary mb-1">
+<span class="material-symbols-outlined text-[16px]">thermostat</span>
+<span class="font-label-sm text-label-sm">纬度与气候</span>
+</div>
+<p class="font-body-sm text-body-sm font-medium text-on-surface">南纬 1° · 晨雾与安第斯雪水</p>
+</div>
+<div class="p-3 rounded-lg bg-surface-container-lowest">
+<div class="flex items-center gap-1.5 text-secondary mb-1">
+<span class="material-symbols-outlined text-[16px]">nature</span>
+<span class="font-label-sm text-label-sm">原生品种</span>
+</div>
+<p class="font-body-sm text-body-sm font-medium text-on-surface">纯种 Nacional Arriba (古树林)</p>
+</div>
+<div class="p-3 rounded-lg bg-surface-container-lowest">
+<div class="flex items-center gap-1.5 text-secondary mb-1">
+<span class="material-symbols-outlined text-[16px]">local_florist</span>
+<span class="font-label-sm text-label-sm">风味特征</span>
+</div>
+<p class="font-body-sm text-body-sm font-medium text-on-surface">烤坚果、花香余韵、野生黑莓</p>
+</div>
+<div class="p-3 rounded-lg bg-surface-container-lowest">
+<div class="flex items-center gap-1.5 text-secondary mb-1">
+<span class="material-symbols-outlined text-[16px]">handshake</span>
+<span class="font-label-sm text-label-sm">合作承诺</span>
+</div>
+<p class="font-body-sm text-body-sm font-medium text-on-surface">100% 公平贸易 · 溢价直采</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Craftsmanship Timeline: The 5 Steps of Slow Confection -->
+<section class="mt-space-xl px-margin-mobile">
+<div class="flex items-center justify-between mb-1">
+<div class="flex items-center gap-2">
+<span class="w-2.5 h-2.5 rounded-full bg-primary-container"></span>
+<h2 class="font-headline-sm text-headline-sm text-primary font-semibold">5 道慢工匠艺</h2>
+</div>
+<span class="font-label-sm text-label-sm text-secondary tracking-widest uppercase">The 5 Slow Steps</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-space-md">
+      摒弃工业级极速流水线，遵循 19 世纪可可作坊的耐心节奏。
+    </p>
+<!-- Timeline Wrapper -->
+<div class="relative pl-6 space-y-space-lg">
+<!-- Continuous Timeline Vertical Guideline -->
+<div class="absolute left-2.5 top-3 bottom-4 w-0.5 bg-surface-container-highest"></div>
+<!-- Step 01 -->
+<div class="relative group">
+<div class="absolute -left-6 top-0 w-5 h-5 rounded-full bg-primary-container text-on-primary flex items-center justify-center font-label-sm text-[10px] font-bold shadow-sm">
+          1
+        </div>
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm">
+<div class="flex items-center justify-between mb-1">
+<h3 class="font-headline-sm text-base text-primary font-medium">手工逐粒精选</h3>
+<span class="font-label-sm text-label-sm text-secondary uppercase">Hand-Sorting</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+            挑除破损、未成熟豆与微小瑕疵，仅留下成熟度适宜、油脂丰盈的饱满豆粒。
+          </p>
+</div>
+</div>
+<!-- Step 02 -->
+<div class="relative group">
+<div class="absolute -left-6 top-0 w-5 h-5 rounded-full bg-primary-container text-on-primary flex items-center justify-center font-label-sm text-[10px] font-bold shadow-sm">
+          2
+        </div>
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm">
+<div class="flex items-center justify-between mb-1">
+<h3 class="font-headline-sm text-base text-primary font-medium">低温慢火轻烘</h3>
+<span class="font-label-sm text-label-sm text-secondary uppercase">Gentle Roasting</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+            118℃ 精准热风轻烘，唤醒豆心深处的花果清香与坚果芳香烃，最大化保留天然多酚与抗氧化物。
+          </p>
+</div>
+</div>
+<!-- Step 03 -->
+<div class="relative group">
+<div class="absolute -left-6 top-0 w-5 h-5 rounded-full bg-primary-container text-on-primary flex items-center justify-center font-label-sm text-[10px] font-bold shadow-sm">
+          3
+        </div>
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm">
+<div class="flex items-center justify-between mb-1">
+<h3 class="font-headline-sm text-base text-primary font-medium">天然风力去壳与压碎</h3>
+<span class="font-label-sm text-label-sm text-secondary uppercase">Winnowing &amp; Cracking</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+            借助可调速风道轻柔吹拂，将焦脆轻薄的外皮彻底剥离，获得纯净、酥脆且满溢香气的原生可可碎 Nibs。
+          </p>
+</div>
+</div>
+<!-- Step 04 (Featured with IMAGE_12) -->
+<div class="relative group">
+<div class="absolute -left-6 top-0 w-5 h-5 rounded-full bg-primary text-on-primary flex items-center justify-center font-label-sm text-[10px] font-bold ring-4 ring-secondary-container shadow-sm">
+          4
+        </div>
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-md overflow-hidden">
+<div class="flex items-center justify-between mb-1">
+<h3 class="font-headline-sm text-base text-primary font-medium">传统天然花岗岩 72h 慢磨</h3>
+<span class="font-label-sm text-label-sm text-secondary uppercase">Stone Conching</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed mb-space-sm">
+            重型花岗岩研磨轮缓缓翻滚，天然摩擦微温挥发酸苦杂质，释放油脂与香浓丝滑。
+          </p>
+<!-- Melangeur Craft Image Spotlight -->
+<div class="relative w-full h-44 rounded-lg overflow-hidden my-space-sm bg-surface-container">
+<img alt="Traditional granite stone melangeur conching warm silky chocolate ribbons" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDuT751CbG0rKiF3QUd6WT36AThsb6T0JU4YHpWGpnj9D_5HyoM910TOUeQ1dXsRhfnIZRzHNgZqeYX-aXHTXmr3pNRjleS29lY7vDoI_-WasR7xNnt3XKFiG5_UGjGTrHhTCWCxJW3YnA3ePxU_1_BOaPvaYjx0MgsiIHoLHeSY7za1-Sm97YnsgmqjhMBYwgJysHj7F5zItrBJBn0zlsHk377vjrxS83_J8Czuvht"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/70 via-transparent to-transparent"></div>
+<div class="absolute bottom-2.5 left-3 right-3 flex items-center justify-between">
+<span class="px-2.5 py-1 rounded bg-surface/90 backdrop-blur-md text-primary font-label-sm text-label-sm font-semibold">
+                细度达到 18 微米 · 丝绒般滑过舌尖
+              </span>
+<span class="text-on-primary font-label-sm text-label-sm flex items-center gap-1">
+<span class="material-symbols-outlined text-[15px]">timer</span> 72h 慢熬
+              </span>
+</div>
+</div>
+</div>
+</div>
+<!-- Step 05 -->
+<div class="relative group">
+<div class="absolute -left-6 top-0 w-5 h-5 rounded-full bg-primary-container text-on-primary flex items-center justify-center font-label-sm text-[10px] font-bold shadow-sm">
+          5
+        </div>
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm">
+<div class="flex items-center justify-between mb-1">
+<h3 class="font-headline-sm text-base text-primary font-medium">大理石手工调温与凝固</h3>
+<span class="font-label-sm text-label-sm text-secondary uppercase">Marble Hand-Tempering</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+            工匠以刮刀在冰凉大理石上翻动，形成稳定的 Beta-V 晶型结构，带来清脆的折断声与柔美缎光。
+          </p>
+</div>
+</div>
+</div>
+</section>
+<!-- Sensory Radar & Flavor Notes Comparison -->
+<section class="mt-space-xl px-margin-mobile">
+<div class="bg-surface-container-low p-space-lg rounded-2xl shadow-sm">
+<div class="flex items-center justify-between mb-space-sm">
+<div>
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary">SENSORY EVALUATION</span>
+<h2 class="font-headline-sm text-headline-sm text-primary font-medium mt-0.5">风土感官图谱</h2>
+</div>
+<div class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[20px]">insights</span>
+</div>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-space-md">
+        纳波河谷 70% 庄园黑巧的风味平衡雷达，天然发酵蕴藏丰富层次。
+      </p>
+<!-- Flavor Meter Sliders -->
+<div class="space-y-space-md">
+<!-- Metric 1 -->
+<div>
+<div class="flex justify-between items-center mb-1">
+<span class="font-label-md text-label-md text-on-surface font-medium">坚果醇厚 · Nutty &amp; Rich</span>
+<span class="font-label-md text-label-md text-primary font-bold">9.0 / 10</span>
+</div>
+<div class="w-full h-2 rounded-full bg-surface-container-highest overflow-hidden">
+<div class="h-full rounded-full bg-primary-container" style="width: 90%;"></div>
+</div>
+</div>
+<!-- Metric 2 -->
+<div>
+<div class="flex justify-between items-center mb-1">
+<span class="font-label-md text-label-md text-on-surface font-medium">果酸明朗 · Bright Fruit Acidity</span>
+<span class="font-label-md text-label-md text-primary font-bold">7.5 / 10</span>
+</div>
+<div class="w-full h-2 rounded-full bg-surface-container-highest overflow-hidden">
+<div class="h-full rounded-full bg-primary-container" style="width: 75%;"></div>
+</div>
+</div>
+<!-- Metric 3 -->
+<div>
+<div class="flex justify-between items-center mb-1">
+<span class="font-label-md text-label-md text-on-surface font-medium">花香余韵 · Floral Finish</span>
+<span class="font-label-md text-label-md text-primary font-bold">8.5 / 10</span>
+</div>
+<div class="w-full h-2 rounded-full bg-surface-container-highest overflow-hidden">
+<div class="h-full rounded-full bg-primary-container" style="width: 85%;"></div>
+</div>
+</div>
+<!-- Metric 4 -->
+<div>
+<div class="flex justify-between items-center mb-1">
+<span class="font-label-md text-label-md text-on-surface font-medium">质地顺滑度 · Silky Velvet</span>
+<span class="font-label-md text-label-md text-primary font-bold">9.8 / 10</span>
+</div>
+<div class="w-full h-2 rounded-full bg-surface-container-highest overflow-hidden">
+<div class="h-full rounded-full bg-primary-container" style="width: 98%;"></div>
+</div>
+</div>
+</div>
+<!-- Mini Flavor Badges -->
+<div class="flex flex-wrap gap-2 mt-space-md pt-space-sm">
+<span class="px-2.5 py-1 rounded-full bg-surface-container-lowest text-on-surface font-label-sm text-label-sm">
+          # 烘烤榛子
+        </span>
+<span class="px-2.5 py-1 rounded-full bg-surface-container-lowest text-on-surface font-label-sm text-label-sm">
+          # 野生黑莓
+        </span>
+<span class="px-2.5 py-1 rounded-full bg-surface-container-lowest text-on-surface font-label-sm text-label-sm">
+          # 茉莉尾韵
+        </span>
+<span class="px-2.5 py-1 rounded-full bg-surface-container-lowest text-on-surface font-label-sm text-label-sm">
+          # 微醺雪松
+        </span>
+</div>
+</div>
+</section>
+<!-- Sustainable Commitment / Transparency Badge -->
+<section class="mt-space-xl px-margin-mobile">
+<div class="p-space-lg rounded-2xl bg-surface-container-lowest shadow-sm flex flex-col gap-3 relative overflow-hidden">
+<div class="flex items-center gap-3">
+<div class="w-12 h-12 rounded-full bg-secondary-container/40 flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[26px] text-primary">verified</span>
+</div>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-primary font-medium">大地契约 · Earth &amp; Forest Pledge</h3>
+<p class="font-label-sm text-label-sm text-secondary uppercase tracking-widest">TRACEABILITY &amp; ETHICS</p>
+</div>
+</div>
+<div class="space-y-2 mt-1">
+<div class="flex items-start gap-2.5">
+<span class="material-symbols-outlined text-[18px] text-primary shrink-0 mt-0.5">park</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+<strong class="text-on-surface">零砍伐农林复合系统：</strong>可可树与香蕉树、高冠雨林乔木共生，维护原始生物多样性。
+          </p>
+</div>
+<div class="flex items-start gap-2.5">
+<span class="material-symbols-outlined text-[18px] text-primary shrink-0 mt-0.5">recycling</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+<strong class="text-on-surface">100% 可降解包装：</strong>内膜采用可堆肥植物纤维素，外盒为 FSC 认证原色艺术纸。
+          </p>
+</div>
+<div class="flex items-start gap-2.5">
+<span class="material-symbols-outlined text-[18px] text-primary shrink-0 mt-0.5">volunteer_activism</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+<strong class="text-on-surface">农夫直联共享：</strong>直接将零售收益的固定比例反哺原产地社区学校与医疗站。
+          </p>
+</div>
+</div>
+<div class="mt-2 pt-space-sm bg-surface-container-low p-3 rounded-lg flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-secondary">庄园批次追溯码：</span>
+<span class="font-mono text-xs font-semibold text-primary tracking-widest bg-surface px-2 py-0.5 rounded">EC-2025-VIC-07</span>
+</div>
+</div>
+</section>
+<!-- Slogan Banner & Call to Action -->
+<section class="mt-space-xl px-margin-mobile">
+<div class="rounded-2xl bg-primary-container text-on-primary p-space-lg shadow-xl text-center flex flex-col items-center">
+<span class="material-symbols-outlined text-[32px] text-tertiary-fixed mb-space-xs">hourglass_empty</span>
+<h2 class="font-headline-md text-headline-md font-medium text-on-primary mb-1">
+        让时间说话，慢也是一种滋味。
+      </h2>
+<p class="font-headline-sm text-base text-tertiary-fixed italic font-light mb-space-lg">
+        Taste the Patience of Nature.
+      </p>
+<button class="w-full py-3.5 px-6 rounded-full bg-surface text-primary font-label-lg text-label-lg font-semibold shadow-md active:scale-[0.98] transition-transform flex items-center justify-center gap-2" type="button">
+<span>品尝厄瓜多尔 70% 庄园黑巧</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</button>
+<button class="mt-space-md text-tertiary-fixed hover:text-on-primary font-label-md text-label-md transition-colors underline underline-offset-4 decoration-tertiary-fixed/40" type="button">
+        返回产品目录 · Back to Catalog
+      </button>
+</div>
+</section>
+<!-- Editorial Footer Branding -->
+<footer class="mt-space-xl pt-space-lg pb-space-lg text-center px-margin-mobile">
+<div class="flex items-center justify-center gap-2 mb-1 text-primary">
+<span class="font-headline-md font-bold tracking-widest">ANCOO</span>
+</div>
+<p class="font-label-sm text-label-sm text-secondary tracking-widest uppercase mb-1">
+      CRAFT COCOA ARCHIVE · 纯粹可可 · 慢度时光
+    </p>
+<p class="font-body-sm text-[11px] text-on-surface-variant/70">
+      © 2025 ANCOO CRAFT CACAO CO. ALL RIGHTS RESERVED.
+    </p>
+</footer>
+</div>
+<script>
+  (function() {
+    const tabs = document.querySelectorAll('.origin-btn');
+    tabs.forEach(tab => {
+      tab.addEventListener('click', function() {
+        tabs.forEach(t => {
+          t.classList.remove('bg-primary-container', 'text-on-primary', 'shadow-sm');
+          t.classList.add('bg-surface-container-high', 'text-on-surface-variant');
+        });
+        this.classList.remove('bg-surface-container-high', 'text-on-surface-variant');
+        this.classList.add('bg-primary-container', 'text-on-primary', 'shadow-sm');
+      });
+    });
+  })();
+</script></main><nav class="fixed bottom-0 w-full z-50 pb-safe bg-surface/85 backdrop-blur-xl shadow-[0_-4px_24px_rgba(86,26,5,0.06)]" data-active-classes="text-primary-container font-semibold"><div class="flex justify-around items-center h-20 px-space-xs"><a class="flex flex-col items-center justify-center min-w-[56px] min-h-[44px] text-on-surface-variant hover:text-primary-container transition-all group" data-path="home" href="#"><span class="material-symbols-outlined text-[24px] mb-0.5 transition-transform group-active:scale-95">cottage</span><span class="font-label-sm text-label-sm tracking-tight text-center leading-none">首页 / Home</span></a><a class="flex flex-col items-center justify-center min-w-[56px] min-h-[44px] text-on-surface-variant hover:text-primary-container transition-all group" data-path="products" href="#"><span class="material-symbols-outlined text-[24px] mb-0.5 transition-transform group-active:scale-95">category</span><span class="font-label-sm text-label-sm tracking-tight text-center leading-none">产品 / Explore</span></a><a class="flex flex-col items-center justify-center min-w-[56px] min-h-[44px] text-on-surface-variant hover:text-primary-container transition-all group" data-path="mood" href="#"><span class="material-symbols-outlined text-[24px] mb-0.5 transition-transform group-active:scale-95">spa</span><span class="font-label-sm text-label-sm tracking-tight text-center leading-none">心绪 / Mood</span></a><a class="flex flex-col items-center justify-center min-w-[56px] min-h-[44px] text-on-surface-variant hover:text-primary-container transition-all group" data-path="story" href="#"><span class="material-symbols-outlined text-[24px] mb-0.5 transition-transform group-active:scale-95">auto_stories</span><span class="font-label-sm text-label-sm tracking-tight text-center leading-none">故事 / Story</span></a><a class="flex flex-col items-center justify-center min-w-[56px] min-h-[44px] text-on-surface-variant hover:text-primary-container transition-all group" data-path="my" href="#"><span class="material-symbols-outlined text-[24px] mb-0.5 transition-transform group-active:scale-95">person</span><span class="font-label-sm text-label-sm tracking-tight text-center leading-none">空间 / My</span></a></div></nav></body></html>

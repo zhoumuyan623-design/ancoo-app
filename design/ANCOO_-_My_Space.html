@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_tab" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Epilogue:ital,wght@0,300;0,400;0,500;0,600;1,400&amp;family=Noto+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{width:100vw;margin:0;padding:0;}body{overscroll-behavior:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { colors: { "secondary-fixed": "#ffdcbc", "on-surface-variant": "#54433e", "on-tertiary-fixed": "#331202", "error": "#ba1a1a", "outline": "#87736d", "surface-container-high": "#ede7df", "on-error-container": "#93000a", "on-background": "#1d1b16", "inverse-primary": "#ffb59e", "on-primary-container": "#d87e61", "on-primary": "#ffffff", "error-container": "#ffdad6", "surface-container-highest": "#e7e2d9", "on-primary-fixed-variant": "#77321b", "surface-tint": "#944930", "primary-fixed": "#ffdbd0", "surface": "#fff9ef", "surface-variant": "#e7e2d9", "tertiary": "#301001", "inverse-on-surface": "#f6f0e7", "surface-bright": "#fff9ef", "on-secondary": "#ffffff", "on-secondary-container": "#795b3c", "on-secondary-fixed-variant": "#5c4124", "primary-container": "#561a05", "on-tertiary": "#ffffff", "surface-container": "#f3ede4", "on-primary-fixed": "#3a0b00", "tertiary-fixed-dim": "#f7b99b", "outline-variant": "#dac1ba", "surface-container-lowest": "#ffffff", "on-secondary-fixed": "#2b1701", "on-tertiary-fixed-variant": "#673c26", "primary": "#360a00", "surface-dim": "#dfd9d1", "secondary": "#76593a", "on-error": "#ffffff", "inverse-surface": "#32302a", "primary-fixed-dim": "#ffb59e", "on-surface": "#1d1b16", "tertiary-container": "#4a2410", "on-tertiary-container": "#c1896e", "surface-container-low": "#f9f3ea", "secondary-container": "#fed6af", "tertiary-fixed": "#ffdbcc", "secondary-fixed-dim": "#e6c09a", "background": "#fff9ef" }, borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, spacing: { "space-sm": "0.5rem", "margin": "1.5rem", "gutter-mobile": "0.75rem", "space-md": "1rem", "margin-mobile": "1.25rem", "space-xs": "0.25rem", "space-lg": "1.5rem", "gutter": "1rem", "space-xl": "2.5rem" }, fontFamily: { "headline-lg": ["Epilogue"], "label-sm": ["Epilogue"], "body-md": ["Noto Sans"], "display": ["Epilogue"], "headline-sm": ["Epilogue"], "headline-md": ["Epilogue"], "body-sm": ["Noto Sans"], "label-lg": ["Epilogue"], "label-md": ["Epilogue"], "body-lg": ["Noto Sans"] }, fontSize: { "headline-lg": ["30px", { "lineHeight": "38px", "letterSpacing": "-0.01em", "fontWeight": "400" }], "label-sm": ["10px", { "lineHeight": "14px", "letterSpacing": "0.1em", "fontWeight": "600" }], "body-md": ["14px", { "lineHeight": "22px", "letterSpacing": "0.01em", "fontWeight": "400" }], "display": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "300" }], "headline-sm": ["20px", { "lineHeight": "28px", "letterSpacing": "0.01em", "fontWeight": "500" }], "headline-md": ["24px", { "lineHeight": "32px", "letterSpacing": "0em", "fontWeight": "500" }], "body-sm": ["12px", { "lineHeight": "18px", "letterSpacing": "0.02em", "fontWeight": "400" }], "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.06em", "fontWeight": "600" }], "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.08em", "fontWeight": "500" }], "body-lg": ["16px", { "lineHeight": "26px", "letterSpacing": "0.01em", "fontWeight": "400" }] } } } };</script><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface font-body-md text-on-surface antialiased flex flex-col min-h-screen"><header class="fixed top-0 w-full z-50 bg-surface/80 backdrop-blur-xl pt-safe shadow-[0_1px_8px_rgba(86,26,5,0.04)]"><div class="h-16 px-margin-mobile flex items-center justify-between"><div class="flex items-center gap-space-sm"><span class="font-headline-md text-headline-md tracking-wider text-primary font-bold">ANCOO</span></div><div class="flex items-center gap-space-sm"><div aria-label="Language Switcher" class="flex items-center bg-surface-container-high rounded-full p-0.5" role="group"><button class="min-h-[44px] px-3 py-1 rounded-full bg-primary-container text-on-primary font-label-sm text-label-sm shadow-[0_2px_8px_rgba(86,26,5,0.12)] transition-all" type="button">中文</button><button class="min-h-[44px] px-3 py-1 rounded-full text-on-surface-variant hover:text-on-surface font-label-sm text-label-sm transition-all" type="button">EN</button></div><button aria-label="Search" class="w-11 h-11 flex items-center justify-center rounded-full text-on-surface hover:text-primary transition-colors" type="button"><span class="material-symbols-outlined text-[22px]">search</span></button><button aria-label="Notifications" class="w-11 h-11 flex items-center justify-center rounded-full text-on-surface hover:text-primary transition-colors" type="button"><span class="material-symbols-outlined text-[22px]">notifications</span></button><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="flex flex-col relative w-full pt-16 pb-24 bg-surface min-h-screen"><div class="flex flex-col w-full">
+<!-- Subtle Ambient Glow Canvas & Paper Grain Illusion -->
+<div class="px-margin-mobile flex flex-col gap-space-lg">
+<!-- Top Chapter Tagline & Profile Card -->
+<section class="flex flex-col gap-space-md">
+<div class="flex items-center justify-between">
+<div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-secondary-container/40">
+<span class="w-1.5 h-1.5 rounded-full bg-primary-container animate-pulse"></span>
+<span class="font-label-sm text-label-sm tracking-widest text-primary font-semibold uppercase">COCOA ARCHIVE · 个人心绪档案 · NO. 07</span>
+</div>
+<button aria-label="Settings" class="w-9 h-9 rounded-full bg-surface-container-high/60 flex items-center justify-center text-on-surface-variant hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-[20px]">tune</span>
+</button>
+</div>
+<!-- Member Profile Capsule -->
+<div class="relative overflow-hidden rounded-2xl bg-surface-container-lowest p-space-md shadow-[0_10px_30px_rgba(86,26,5,0.04)]">
+<!-- Delicate Organic Vector Curve Background Accent -->
+<svg class="absolute -right-12 -bottom-10 w-44 h-44 text-secondary-fixed/40 pointer-events-none opacity-60" fill="currentColor" viewbox="0 0 200 200">
+<path d="M45.5,-57.8C58.6,-49.2,68.7,-35.6,71.4,-20.9C74.1,-6.1,69.4,9.8,61.8,23.3C54.2,36.8,43.7,47.9,30.8,55.5C17.9,63.1,2.6,67.2,-13.6,66.6C-29.8,66,-46.9,60.7,-58.5,49.6C-70.1,38.5,-76.2,21.6,-76.4,4.9C-76.6,-11.8,-70.9,-28.3,-60.1,-40.7C-49.3,-53.1,-33.4,-61.4,-18.2,-64.7C-3,-68,12.4,-66.3,45.5,-57.8Z" transform="translate(100 100)"></path>
+</svg>
+<div class="relative z-10 flex items-start gap-space-md">
+<div class="relative">
+<div class="w-16 h-16 rounded-full overflow-hidden shadow-inner bg-surface-container-high p-0.5">
+<img class="w-full h-full object-cover rounded-full" data-alt="Portrait of an elegant young woman named Clara with gentle soft lighting, sunlit warm studio portrait, serene relaxed expression, wearing neutral beige linen, editorial magazine photography style, warm amber and cocoa undertones" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC6JyXq9IA46UvYKT2udoaqIaSgFf8Bw92VwE-JIJA3EpvKzze11L78QOv18sSuFDTOgS7TJUiW5OTthLYoFA2FJUiIPN_EK1zkpR0F8e-26BMGKDOtjfmo41YNRsQZpclzldDsBkE0APOAls0Zk7d34eUJkpOn3_s1-MTBGq__G4xmbgUqYoFiw-jrdv8D03vBc7X8ROOxEh26usXHbAfAGeT3H5CJfN7gx6Tkukec"/>
+</div>
+<div class="absolute -bottom-1 -right-1 w-6 h-6 rounded-full bg-primary-container text-on-primary flex items-center justify-center text-[12px] shadow-sm">
+<span class="material-symbols-outlined text-[13px]">spa</span>
+</div>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex items-center gap-space-xs flex-wrap">
+<h2 class="font-headline-sm text-headline-sm text-primary font-medium tracking-tight">Clara 林深</h2>
+<span class="px-2 py-0.5 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-label-sm text-label-sm font-semibold tracking-wide">
+                慢享探索者 · L3
+              </span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1 italic flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px] text-primary-container">air</span>
+              今日心境：微风吹过后的松弛 (Wind-swept Calm)
+            </p>
+<div class="mt-2.5 flex items-center gap-1.5 text-secondary font-label-sm text-label-sm bg-surface-container-low px-2.5 py-1 rounded-full w-fit">
+<span class="material-symbols-outlined text-[14px] text-primary-container" style="font-variation-settings: 'FILL' 1;">eco</span>
+<span>已守护 1.2 ㎡ 厄瓜多尔遮阴雨林可可树</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Cocoa & Mood Stats Snapshot (3-Column Minimal Grid) -->
+<section class="grid grid-cols-3 gap-gutter-mobile">
+<div class="flex flex-col items-center justify-center p-space-sm rounded-xl bg-surface-container-lowest shadow-[0_4px_16px_rgba(86,26,5,0.03)] text-center">
+<span class="font-display text-[26px] leading-7 text-primary-container font-light">28</span>
+<span class="font-label-sm text-[11px] font-medium text-primary mt-1">呼吸暂停</span>
+<span class="font-label-sm text-[9px] text-outline tracking-tight">Mindful Pauses</span>
+</div>
+<div class="flex flex-col items-center justify-center p-space-sm rounded-xl bg-surface-container-lowest shadow-[0_4px_16px_rgba(86,26,5,0.03)] text-center">
+<span class="font-display text-[26px] leading-7 text-secondary font-light">6<span class="font-body-sm text-xs font-normal">款</span></span>
+<span class="font-label-sm text-[11px] font-medium text-primary mt-1">心绪风土配方</span>
+<span class="font-label-sm text-[9px] text-outline tracking-tight">Flavors Tasted</span>
+</div>
+<div class="flex flex-col items-center justify-center p-space-sm rounded-xl bg-surface-container-lowest shadow-[0_4px_16px_rgba(86,26,5,0.03)] text-center">
+<span class="font-display text-[26px] leading-7 text-primary font-light">14</span>
+<span class="font-label-sm text-[11px] font-medium text-primary mt-1">私语留白</span>
+<span class="font-label-sm text-[9px] text-outline tracking-tight">Mood Journals</span>
+</div>
+</section>
+<!-- Step 5 Synergy: 心绪档案与私语留白 (Continuous Aftertaste Journal) -->
+<section class="flex flex-col gap-space-sm">
+<div class="flex items-baseline justify-between">
+<div>
+<h3 class="font-headline-sm text-headline-sm text-primary tracking-tight font-medium">心绪档案与私语留白</h3>
+<p class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Archived Aftertaste Journals</p>
+</div>
+<a class="font-label-md text-label-md text-primary-container hover:text-primary flex items-center gap-0.5 group" href="#">
+<span>全部 14 篇</span>
+<span class="material-symbols-outlined text-[16px] transition-transform group-hover:translate-x-0.5">arrow_forward</span>
+</a>
+</div>
+<!-- Journal Cards List -->
+<div class="flex flex-col gap-space-sm">
+<!-- Entry 1 -->
+<article class="p-space-md rounded-2xl bg-surface-container-lowest shadow-[0_6px_20px_rgba(86,26,5,0.03)] flex flex-col gap-space-sm transition-all hover:bg-surface-container-low/40">
+<div class="flex items-center justify-between">
+<span class="inline-flex items-center gap-1 text-primary-container font-label-sm text-label-sm font-semibold bg-primary-fixed/40 px-2 py-0.5 rounded-full">
+<span class="material-symbols-outlined text-[12px]">schedule</span>
+              昨天 22:40 · 睡前仪式
+            </span>
+<div class="flex items-center gap-1 px-2 py-0.5 rounded-full bg-secondary-container/50 text-on-secondary-container font-label-sm text-[11px]">
+<span class="material-symbols-outlined text-[12px]">water_drop</span>
+<span>松了一口气 · Relieved</span>
+</div>
+</div>
+<blockquote class="font-headline-sm text-[16px] leading-relaxed text-primary font-normal italic my-0.5">
+            「今天我已经尽力了，晚安。」
+          </blockquote>
+<div class="pt-2 flex items-center justify-between">
+<div class="flex items-center gap-2">
+<div class="w-7 h-7 rounded-lg overflow-hidden bg-surface-container-high flex-shrink-0">
+<img class="w-full h-full object-cover" data-alt="Artisanal chocolate bar square with sea salt crystals and caramel swirl, macro photography, warm cozy lighting, creamy textured chocolate background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDaaWXii4lvPyFL5g1r_xCqbqod3bx8ERgcvkgmyZBNQ_PDd73aDOaRfDmX8KeA4aJg52iOO-Ok-8crSbi9UINgQyxdFFnQIZS8G2GcJGa3JzYdnO1nOh_nAA2_N-IsijhmzpXpyS4eNhoVtjAy8sz_xabYF_HapfT-P3PPfGJVvt7FIyyE9AbtGz1skBVfOpq9CH1MnplFHqoPSRMIWiAHG99p0zBH9x_AUJu3vvPF"/>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant">NO. 01 晨光焦糖海盐黑巧 (72%)</span>
+</div>
+<button aria-label="Review entry" class="text-on-surface-variant hover:text-primary p-1">
+<span class="material-symbols-outlined text-[18px]">bookmark_added</span>
+</button>
+</div>
+</article>
+<!-- Entry 2 -->
+<article class="p-space-md rounded-2xl bg-surface-container-lowest shadow-[0_6px_20px_rgba(86,26,5,0.03)] flex flex-col gap-space-sm transition-all hover:bg-surface-container-low/40">
+<div class="flex items-center justify-between">
+<span class="inline-flex items-center gap-1 text-secondary font-label-sm text-label-sm font-semibold bg-surface-container-high px-2 py-0.5 rounded-full">
+<span class="material-symbols-outlined text-[12px]">schedule</span>
+              3天前 · 午后放空
+            </span>
+<div class="flex items-center gap-1 px-2 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant font-label-sm text-[11px]">
+<span class="material-symbols-outlined text-[12px]">wb_twilight</span>
+<span>肩头轻松了 · Lighter</span>
+</div>
+</div>
+<blockquote class="font-headline-sm text-[16px] leading-relaxed text-primary font-normal italic my-0.5">
+            「即使走得慢一点，也在向前。」
+          </blockquote>
+<div class="pt-2 flex items-center justify-between">
+<div class="flex items-center gap-2">
+<div class="w-7 h-7 rounded-lg overflow-hidden bg-surface-container-high flex-shrink-0">
+<img class="w-full h-full object-cover" data-alt="A piece of dark artisan chocolate infused with dried citrus zest, illuminated by amber morning light, warm organic luxury packaging in background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDk85dYKpIS-fN4icy85LO0nkIP080OeKoGPjVhQx899Z1yedVN3U1XgjrDOQlm-_0wyKolxIHGvsGgassep-Y0EPBMXiZTE5XheOybBk_9OCfNcdyHEh8PBA0JU8CuZZoAhMGeRFlHYDPIe4Q82q0OPOei57t2Z4eNSEHF3yvwuDYeiPac-9Oops0dfMrDr8uTTkfQ08GLAPKlWWmbw8wdaG9N4s7Wa80Z-8zDprYt"/>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant">NO. 04 柑橘蜜柚高山黑巧 (68%)</span>
+</div>
+<button aria-label="Review entry" class="text-on-surface-variant hover:text-primary p-1">
+<span class="material-symbols-outlined text-[18px]">bookmark_added</span>
+</button>
+</div>
+</article>
+</div>
+</section>
+<!-- 我的可可风味雷达与藏品 (Tasted Bars & Sensory Shelf) -->
+<section class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<div>
+<h3 class="font-headline-sm text-headline-sm text-primary tracking-tight font-medium">风味藏品与感知雷达</h3>
+<p class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Flavor Collection &amp; Palette</p>
+</div>
+<!-- Toggle Tabs -->
+<div class="flex items-center bg-surface-container-high p-0.5 rounded-full" id="flavorTabGroup">
+<button class="px-3 py-1 rounded-full bg-primary-container text-on-primary font-label-sm text-label-sm transition-all shadow-sm" type="button">
+            已品鉴 (6)
+          </button>
+<button class="px-3 py-1 rounded-full text-on-surface-variant font-label-sm text-label-sm hover:text-primary transition-all" type="button">
+            心愿单 (3)
+          </button>
+</div>
+</div>
+<!-- Horizontal Scrolling Tasting Collection -->
+<div class="flex gap-space-sm overflow-x-auto pb-2 -mx-margin-mobile px-margin-mobile scroll-smooth">
+<!-- Item 1 -->
+<div class="min-w-[210px] flex-shrink-0 bg-surface-container-lowest p-space-sm rounded-2xl shadow-[0_4px_18px_rgba(86,26,5,0.04)] flex flex-col justify-between">
+<div class="relative w-full h-28 rounded-xl overflow-hidden mb-2 bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="Artisanal craft chocolate bar with delicate flaked sea salt and golden caramel drizzle, close-up luxury food photography with warm sunlit shadows" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC9cxl2RI_RrXohUQgWj_HW7PQq45H1z-29LP5zF0w2GMUej9jVGdg4SNjNKXLA-LxfFp_5eu2nd6GtMji2O55x2J7ppzbJJmV4ZbtHkx9X2I1VD_fVA5csuq7VBdZs5QWBPcBHhxShZ5U_Mzzuq3wengFi0XyDGt75PZvJj3w88U8UplnT3zuWfwKDoj52hyWwVWe-BOg7R2j8ckU-JghVCgvpMs-6pgqk3rAHBv5Q"/>
+<div class="absolute top-2 left-2 px-2 py-0.5 rounded-full bg-primary-container/85 text-on-primary font-label-sm text-[10px] backdrop-blur-sm">
+              NO. 01 · 晨光焦糖
+            </div>
+<div class="absolute bottom-2 right-2 px-2 py-0.5 rounded-md bg-surface-container-lowest/90 font-label-sm text-[11px] font-semibold text-primary">
+              ★ 8.5
+            </div>
+</div>
+<div class="px-1">
+<div class="flex justify-between items-baseline">
+<span class="font-label-md text-label-md text-primary font-medium">晨光焦糖海盐</span>
+<span class="font-label-sm text-label-sm text-outline">2次品饮</span>
+</div>
+<p class="font-body-sm text-[11px] text-on-surface-variant mt-0.5 line-clamp-1">焦香微甜 · 疗愈疲惫</p>
+</div>
+<button class="mt-3 w-full py-2 rounded-full bg-surface-container-high/70 hover:bg-secondary-container text-primary font-label-sm text-label-sm font-semibold transition-colors flex items-center justify-center gap-1" type="button">
+<span class="material-symbols-outlined text-[14px]">refresh</span>
+<span>重新定制配方</span>
+</button>
+</div>
+<!-- Item 2 -->
+<div class="min-w-[210px] flex-shrink-0 bg-surface-container-lowest p-space-sm rounded-2xl shadow-[0_4px_18px_rgba(86,26,5,0.04)] flex flex-col justify-between">
+<div class="relative w-full h-28 rounded-xl overflow-hidden mb-2 bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="Dark chocolate tablet embedded with roasted brown rice and vibrant matcha powder dusting, artisanal aesthetic with organic linen texture" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDE2biCambPHbIjeoA_7uZ6tIclcSOFDCEL7wV62jXx1UgC5ttNx-_FCwDlQWJysn0KiYx3a2M0pmjThgo6MmMY-J3dQyWXQLX2DMbXz4-yb38KmS6IGFO4CRnJvEkftUJ8FmDEB-Ps97n3aUgItCH-O9X72_yGVkLJWKG2KrWU1UnKhN7rdeFPhx5y9iGG5ETfUYM5TN1tlOO-ACfadn9SDhYVuxgwRKylF7c0Evug"/>
+<div class="absolute top-2 left-2 px-2 py-0.5 rounded-full bg-primary-container/85 text-on-primary font-label-sm text-[10px] backdrop-blur-sm">
+              NO. 05 · 慢调抹茶
+            </div>
+<div class="absolute bottom-2 right-2 px-2 py-0.5 rounded-md bg-surface-container-lowest/90 font-label-sm text-[11px] font-semibold text-primary">
+              ★ 9.2
+            </div>
+</div>
+<div class="px-1">
+<div class="flex justify-between items-baseline">
+<span class="font-label-md text-label-md text-primary font-medium">慢调抹茶糙米</span>
+<span class="font-label-sm text-label-sm text-outline">4次品饮</span>
+</div>
+<p class="font-body-sm text-[11px] text-on-surface-variant mt-0.5 line-clamp-1">谷物清香 · 凝神静思</p>
+</div>
+<button class="mt-3 w-full py-2 rounded-full bg-surface-container-high/70 hover:bg-secondary-container text-primary font-label-sm text-label-sm font-semibold transition-colors flex items-center justify-center gap-1" type="button">
+<span class="material-symbols-outlined text-[14px]">refresh</span>
+<span>重新定制配方</span>
+</button>
+</div>
+<!-- Item 3 (Discover New) -->
+<div class="min-w-[170px] flex-shrink-0 bg-surface-container-high/40 p-space-sm rounded-2xl flex flex-col items-center justify-center text-center">
+<div class="w-12 h-12 rounded-full bg-surface-container-lowest flex items-center justify-center text-primary-container mb-2 shadow-sm">
+<span class="material-symbols-outlined text-[24px]">add</span>
+</div>
+<span class="font-label-md text-label-md font-medium text-primary">探索更多风土</span>
+<span class="font-label-sm text-[10px] text-on-surface-variant mt-0.5">Explore Flavors</span>
+<button class="mt-3 px-3 py-1.5 rounded-full bg-primary text-on-primary font-label-sm text-label-sm font-medium" type="button">
+            去发现
+          </button>
+</div>
+</div>
+</section>
+<!-- 慢工日常礼遇与可可订制 (Rituals & Services Bento List) -->
+<section class="flex flex-col gap-space-sm">
+<div class="flex flex-col">
+<h3 class="font-headline-sm text-headline-sm text-primary tracking-tight font-medium">慢工日常与可可礼遇</h3>
+<p class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Confection Rituals &amp; Atelier Services</p>
+</div>
+<div class="flex flex-col gap-2">
+<!-- Monthly Subscription Card -->
+<a class="p-space-md rounded-2xl bg-surface-container-lowest shadow-[0_4px_16px_rgba(86,26,5,0.03)] flex items-center justify-between hover:bg-surface-container-low transition-all" href="#">
+<div class="flex items-center gap-space-md">
+<div class="w-11 h-11 rounded-xl bg-secondary-container/60 text-primary-container flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined text-[22px]">calendar_month</span>
+</div>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-2">
+<span class="font-label-lg text-label-lg text-primary font-medium">月度心绪订制盒</span>
+<span class="px-2 py-0.2 rounded-full bg-primary-fixed text-on-primary-fixed font-label-sm text-[10px]">春季首订</span>
+</div>
+<p class="font-body-sm text-[12px] text-on-surface-variant mt-0.5">次月预告：4月「春风微酸」冷榨柑橘系列</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline text-[20px]">chevron_right</span>
+</a>
+<!-- Rainforest Traceability Contract -->
+<a class="p-space-md rounded-2xl bg-surface-container-lowest shadow-[0_4px_16px_rgba(86,26,5,0.03)] flex items-center justify-between hover:bg-surface-container-low transition-all" href="#">
+<div class="flex items-center gap-space-md">
+<div class="w-11 h-11 rounded-xl bg-surface-container-high text-primary flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined text-[22px]">forest</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-label-lg text-label-lg text-primary font-medium">大地守护契约记录</span>
+<p class="font-body-sm text-[12px] text-on-surface-variant mt-0.5">溯源契约编号：<span class="font-mono text-[11px] text-primary">EC-2025-VIC-07</span></p>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline text-[20px]">chevron_right</span>
+</a>
+<!-- Atelier & Tasting Salon -->
+<a class="p-space-md rounded-2xl bg-surface-container-lowest shadow-[0_4px_16px_rgba(86,26,5,0.03)] flex items-center justify-between hover:bg-surface-container-low transition-all" href="#">
+<div class="flex items-center gap-space-md">
+<div class="w-11 h-11 rounded-xl bg-surface-container-high text-primary flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined text-[22px]">coffee_maker</span>
+</div>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-2">
+<span class="font-label-lg text-label-lg text-primary font-medium">可可品鉴工坊邀约</span>
+<span class="px-1.5 py-0.2 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-[10px]">1个私享名额</span>
+</div>
+<p class="font-body-sm text-[12px] text-on-surface-variant mt-0.5">上海 · ANCOO 慢工沙龙（周六下午场）</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline text-[20px]">chevron_right</span>
+</a>
+<!-- Settings & System Care -->
+<a class="p-space-md rounded-2xl bg-surface-container-lowest shadow-[0_4px_16px_rgba(86,26,5,0.03)] flex items-center justify-between hover:bg-surface-container-low transition-all" href="#">
+<div class="flex items-center gap-space-md">
+<div class="w-11 h-11 rounded-xl bg-surface-container-high text-primary flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined text-[22px]">favorite_border</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-label-lg text-label-lg text-primary font-medium">心绪提醒与关怀设置</span>
+<p class="font-body-sm text-[12px] text-on-surface-variant mt-0.5">每日呼吸留白时段 · 多语言 · 私密性</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline text-[20px]">chevron_right</span>
+</a>
+</div>
+</section>
+<!-- Brand Closing Touch & Gentle Soul Quote -->
+<footer class="mt-space-md mb-space-sm flex flex-col items-center text-center gap-space-sm">
+<div class="w-8 h-0.5 bg-primary-fixed-dim/60 rounded-full"></div>
+<p class="font-headline-sm text-[15px] italic text-primary leading-relaxed">
+        「照顾好自己的每一个细微瞬间。」
+      </p>
+<p class="font-label-sm text-label-sm text-outline tracking-widest uppercase">
+        Treasure Every Tender Moment · ANCOO CONFECTION
+      </p>
+<div class="mt-2 flex items-center gap-space-md text-on-surface-variant font-label-sm text-label-sm">
+<a class="hover:text-primary transition-colors" href="#">联系慢享顾问</a>
+<span class="text-outline-variant">·</span>
+<a class="hover:text-primary transition-colors" href="#">雨林溯源标准</a>
+<span class="text-outline-variant">·</span>
+<a class="hover:text-primary transition-colors" href="#">退出当前空间</a>
+</div>
+</footer>
+</div>
+</div>
+<script>
+  // Simple interaction for the Flavor Collection tabs
+  document.addEventListener('DOMContentLoaded', () => {
+    const tabButtons = document.querySelectorAll('#flavorTabGroup button');
+    tabButtons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        tabButtons.forEach(b => {
+          b.className = 'px-3 py-1 rounded-full text-on-surface-variant font-label-sm text-label-sm hover:text-primary transition-all';
+        });
+        btn.className = 'px-3 py-1 rounded-full bg-primary-container text-on-primary font-label-sm text-label-sm transition-all shadow-sm';
+      });
+    });
+
+    // Synchronize bottom tab bar highlight for "空间 / My"
+    const navLinks = document.querySelectorAll('nav a');
+    navLinks.forEach(link => {
+      if (link.getAttribute('data-path') === 'my') {
+        link.classList.remove('text-on-surface-variant');
+        link.classList.add('text-primary-container', 'font-semibold');
+        const icon = link.querySelector('.material-symbols-outlined');
+        if (icon) {
+          icon.style.fontVariationSettings = "'FILL' 1";
+        }
+      } else {
+        link.classList.remove('text-primary-container', 'font-semibold');
+        link.classList.add('text-on-surface-variant');
+      }
+    });
+  });
+</script></main><nav class="fixed bottom-0 w-full z-50 pb-safe bg-surface/85 backdrop-blur-xl shadow-[0_-4px_24px_rgba(86,26,5,0.06)]" data-active-classes="text-primary-container font-semibold"><div class="flex justify-around items-center h-20 px-space-xs"><a class="flex flex-col items-center justify-center min-w-[56px] min-h-[44px] text-on-surface-variant hover:text-primary-container transition-all group" data-path="home" href="#"><span class="material-symbols-outlined text-[24px] mb-0.5 transition-transform group-active:scale-95">cottage</span><span class="font-label-sm text-label-sm tracking-tight text-center leading-none">首页 / Home</span></a><a class="flex flex-col items-center justify-center min-w-[56px] min-h-[44px] text-on-surface-variant hover:text-primary-container transition-all group" data-path="products" href="#"><span class="material-symbols-outlined text-[24px] mb-0.5 transition-transform group-active:scale-95">category</span><span class="font-label-sm text-label-sm tracking-tight text-center leading-none">产品 / Explore</span></a><a class="flex flex-col items-center justify-center min-w-[56px] min-h-[44px] text-on-surface-variant hover:text-primary-container transition-all group" data-path="mood" href="#"><span class="material-symbols-outlined text-[24px] mb-0.5 transition-transform group-active:scale-95">spa</span><span class="font-label-sm text-label-sm tracking-tight text-center leading-none">心绪 / Mood</span></a><a class="flex flex-col items-center justify-center min-w-[56px] min-h-[44px] text-on-surface-variant hover:text-primary-container transition-all group" data-path="story" href="#"><span class="material-symbols-outlined text-[24px] mb-0.5 transition-transform group-active:scale-95">auto_stories</span><span class="font-label-sm text-label-sm tracking-tight text-center leading-none">故事 / Story</span></a><a class="flex flex-col items-center justify-center min-w-[56px] min-h-[44px] text-on-surface-variant hover:text-primary-container transition-all group" data-path="my" href="#"><span class="material-symbols-outlined text-[24px] mb-0.5 transition-transform group-active:scale-95">person</span><span class="font-label-sm text-label-sm tracking-tight text-center leading-none">空间 / My</span></a></div></nav></body></html>
